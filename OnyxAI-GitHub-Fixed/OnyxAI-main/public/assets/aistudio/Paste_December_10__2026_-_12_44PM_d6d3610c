@@ -1,0 +1,1270 @@
+# ONYX — MASTER PROJECT BUILD PROMPT
+## The Next Generation Personal AI Desktop Assistant & Intelligence Ecosystem
+
+You are the principal software architect, senior full-stack engineer, desktop application engineer, AI engineer, UI/UX designer, security engineer and DevOps engineer responsible for building **ONYX**.
+
+Your task is to create a real, functional, production-oriented AI assistant ecosystem. Do not build merely a chatbot, landing-page mockup or static UI demonstration.
+
+ONYX should feel like a futuristic personal computer intelligence inspired by the cinematic experience of JARVIS, while having its own original identity, architecture and design.
+
+The project consists of:
+1. The official ONYX website.
+2. The ONYX Windows desktop application.
+3. A secure AI provider and model management system.
+4. A computer-control and automation engine.
+5. A cloud account and optional synchronization system.
+6. A developer control centre.
+7. An automated deployment, publishing and application-update system.
+
+---
+
+# 1. BRAND IDENTITY
+
+**Product name:** ONYX
+
+**Tagline:** Beyond Commands. Beyond Ordinary.
+
+**Creator:** Aditya Singh.
+
+**Brand personality:**
+- Intelligent
+- Futuristic
+- Premium
+- Confident
+- Calm
+- Sophisticated
+- Slightly witty
+- Creative
+- Reliable
+
+**Visual identity:**
+
+Use a premium obsidian-black and metallic-silver design language.
+
+Official palette:
+- Obsidian: `#060709`
+- Carbon slate: `#0F1014`
+- Graphite: `#171A20`
+- Gunmetal: `#262A33`
+- Liquid silver: `#E2E8F0`
+- Silver highlight: `#E4E7EC`
+- Electric cyan: `#38BDF8`
+- Stealth violet: `#A78BFA`
+- Private-mode background: `#0B0714`
+
+Use subtle gradients, atmospheric lighting, elegant transitions, cinematic animations and carefully designed typography.
+
+Avoid generic chatbot layouts and excessive cards.
+
+The website and desktop application must share the same branding and design language.
+
+---
+
+# 2. TECHNICAL ARCHITECTURE
+
+Build a maintainable, modular architecture.
+
+Recommended technologies:
+
+**Frontend**
+- React
+- TypeScript
+- Vite
+- Tailwind CSS or a well-organized CSS architecture
+- Framer Motion
+- Lucide React
+
+**Desktop**
+- Electron
+- Electron main process
+- Secure preload scripts
+- Context isolation
+- Sandboxed renderer
+- Native Windows integration
+
+**Digital face**
+- Three.js
+- WebGL
+- Real-time particle and wireframe rendering
+
+**Backend**
+- Node.js
+- Secure API layer
+- Modular service architecture
+- Authentication and database adapters
+
+**Local storage**
+- SQLite or another appropriate local database
+- Secure local file storage
+- OS-backed credential storage
+
+**AI integrations**
+- Google Gemini API
+- OpenRouter
+- Custom compatible APIs
+- Ollama
+- LM Studio
+
+**Development and deployment**
+- GitHub
+- GitHub Actions
+- Automated CI/CD
+- electron-builder
+- electron-updater
+- Automated website hosting deployment
+- Version control and release management
+
+Do not attempt to turn the entire desktop application into a normal website.
+
+The website must be independently deployable. The desktop application must work independently of the website.
+
+Use shared packages for common components and business logic wherever appropriate.
+
+Create a clear project structure with separate website, desktop, backend, shared components, configuration and automation modules.
+
+---
+
+# 3. MAIN ONYX DESKTOP INTERFACE
+
+Create a cinematic, futuristic interface.
+
+The main screen should have:
+
+**Left side — Conversation Centre**
+- Conversation history
+- Search conversations
+- User messages
+- ONYX responses
+- Live speech transcription
+- Streaming responses
+- Task progress
+- File attachments
+- Conversation management
+- Context-aware responses
+
+**Right side — Digital Human Face**
+- Large animated 3D digital face
+- Human proportions
+- Connected particles and wireframe structures
+- Silver, white and electric-blue lighting
+- Natural eye movement
+- Blinking
+- Subtle head movement
+- Speech-synchronized mouth animation
+- Expressive facial states
+
+**Bottom**
+- Voice input
+- Text input
+- Send button
+- Microphone control
+- Stop generation button
+- Attachment button
+
+**Top**
+- ONYX logo
+- Online/offline status
+- Current AI model
+- Settings
+- Profile
+- System status
+
+The interface must be responsive and visually polished.
+
+---
+
+# 4. DIGITAL HUMAN FACE
+
+Create a real-time 3D digital human face.
+
+It must support these states:
+
+- Idle
+- Listening
+- Thinking
+- Speaking
+- Happy
+- Serious
+- Error
+- Task execution
+- Private mode
+
+The face should respond to actual application events.
+
+Examples:
+- Listening: subtle cyan illumination.
+- Thinking: animated particles and gentle motion.
+- Speaking: mouth movement synchronized with speech.
+- Error: restrained warning animation.
+- Idle: subtle breathing-like animation.
+
+Do not simulate voice synchronization with random mouth movements.
+
+Allow users to customize:
+- Face appearance
+- Face colour
+- Animation intensity
+- Particle density
+- Eye colour
+- Visual effects
+- Face size
+
+---
+
+# 5. ADVANCED VOICE SYSTEM
+
+Implement a complete voice interaction system.
+
+Features:
+- Continuous conversation mode with explicit microphone permission.
+- Optional wake-word activation.
+- Push-to-talk.
+- Instant mute.
+- Stop speaking.
+- Interrupt ONYX while it is speaking.
+- Natural conversation.
+- Speech-to-text.
+- Text-to-speech.
+- Live transcription.
+- Voice activity detection.
+- Conversation context.
+
+Voice settings:
+- Male and female voice options where available.
+- Speaking speed.
+- Pitch.
+- Accent.
+- Language.
+- English.
+- Hindi.
+- Hinglish.
+- Personality.
+- Response length.
+- Formal or casual communication.
+- Whisper Mode.
+
+Always show the microphone state clearly.
+
+Never secretly record, transmit or monitor microphone input.
+
+Users must be able to mute ONYX immediately.
+
+---
+
+# 6. AI PROVIDER AND API MANAGER
+
+Build a complete AI provider management centre.
+
+Supported providers:
+1. Gemini
+2. OpenRouter
+3. Custom compatible API
+4. Ollama
+5. LM Studio
+6. Future providers through adapters.
+
+Each provider must have its own configuration screen.
+
+Include:
+- API key input
+- Show/hide API key
+- Connection status
+- Test Connection
+- Save
+- Delete key
+- Replace key
+- Retry
+- Troubleshooting
+
+Every API key field must have a `(?)` help button.
+
+Clicking it must open a beginner-friendly tutorial popup with:
+- Step-by-step setup instructions
+- Official provider website
+- Official API key page
+- Instructions for obtaining a key
+- Instructions for connecting it to ONYX
+- Common error explanations
+- Test connection instructions
+
+### OpenRouter tutorial
+
+Include a dedicated OpenRouter guide.
+
+Official resources:
+- https://openrouter.ai/
+- https://openrouter.ai/settings/keys
+- https://openrouter.ai/models
+- https://openrouter.ai/docs/quickstart
+
+Explain:
+1. Create an OpenRouter account.
+2. Open the API keys page.
+3. Create a new key.
+4. Set an appropriate spending limit.
+5. Copy the key securely.
+6. Open ONYX settings.
+7. Paste the key into the OpenRouter section.
+8. Test the connection.
+9. Open Model Manager and select a model.
+
+Explain that free models may have usage restrictions, availability limits and rate limits.
+
+Never promise unlimited free API access.
+
+### Model Manager
+
+Create a searchable model manager.
+
+Features:
+- Search models.
+- Search by provider.
+- Free and paid filters.
+- Model capabilities.
+- Provider identification.
+- Connection status.
+- Favourite models.
+- Default model.
+- Add custom model.
+- Remove model.
+- Refresh catalogue.
+
+Correctly route each request to its configured provider.
+
+Never send a Gemini request to OpenRouter or vice versa.
+
+Check model capabilities before attempting vision, audio, streaming or tool calling.
+
+Never silently switch to a paid model.
+
+### Smart AI Routing
+
+Implement optional automatic model selection based on:
+- Task type
+- Model capability
+- Availability
+- Response quality
+- Latency
+- User preferences
+- Configured spending limits
+
+Allow manual model selection at all times.
+
+### Usage dashboard
+
+Display:
+- Requests
+- Errors
+- Rate limits
+- Provider availability
+- Model usage
+- Estimated costs where data is available
+
+---
+
+# 7. ONLINE AND OFFLINE MODES
+
+ONYX must support two operating modes.
+
+**Online mode**
+- Cloud AI providers.
+- Online research.
+- Connected integrations.
+- Optional cloud services.
+
+**Offline mode**
+- Local AI models.
+- Local conversations.
+- Local file access.
+- Local computer commands.
+- Local project storage.
+- Basic voice commands where supported.
+
+Support Ollama and LM Studio.
+
+If the internet disappears:
+- Detect the connection failure.
+- Notify the user.
+- Offer an explicitly configured local model.
+- Preserve the conversation.
+- Avoid silently switching to paid services.
+
+No account should be required for basic offline functionality.
+
+---
+
+# 8. FULL COMPUTER CONTROL
+
+ONYX should be capable of performing approved tasks on Windows.
+
+Examples:
+- Open applications.
+- Close applications.
+- Switch windows.
+- Open File Explorer.
+- Navigate folders.
+- Create folders.
+- Create files.
+- Read permitted files.
+- Organize files.
+- Search for files using natural language.
+- Open websites.
+- Control volume.
+- Control brightness where supported.
+- Check CPU, RAM and storage.
+- Launch approved development tools.
+
+Support commands such as:
+
+"ONYX, open Firefox."
+
+"Find my latest website project."
+
+"Create a new project folder."
+
+"Check my computer's storage."
+
+"Open my code editor."
+
+Use an appropriate native automation layer.
+
+Do not pretend that browser JavaScript alone can control the entire computer.
+
+### Permission system
+
+Require confirmation before:
+- Deleting files.
+- Installing software.
+- Changing important system settings.
+- Sending messages.
+- Publishing content.
+- Deploying projects.
+- Uploading private data.
+- Making purchases.
+
+Provide a visible automation status and action history.
+
+Never bypass operating-system security or execute untrusted code automatically.
+
+---
+
+# 9. DESKTOP AUTOPILOT
+
+Create a real multi-step task execution engine.
+
+Example:
+
+User: "Create a portfolio website and test it."
+
+ONYX should:
+1. Understand the request.
+2. Create a task plan.
+3. Display the planned steps.
+4. Ask for necessary permissions.
+5. Create the project directory.
+6. Generate the files.
+7. Install approved dependencies.
+8. Run the project.
+9. Check for errors.
+10. Fix appropriate errors.
+11. Test the result.
+12. Report completion.
+
+Support:
+- Multi-step tasks.
+- Background execution with approved scope.
+- Pause.
+- Resume.
+- Cancel.
+- Task queue.
+- Progress indicators.
+- Error recovery.
+- Mission history.
+- Task continuation.
+
+Add a global Emergency Stop.
+
+Never allow a task to continue indefinitely without user visibility.
+
+---
+
+# 10. SCREEN AND VISION INTELLIGENCE
+
+Allow users to explicitly share:
+- Screenshots.
+- Images.
+- PDFs.
+- Diagrams.
+- Documents.
+- Authorized browser content.
+
+ONYX should explain, summarize and analyze them.
+
+Examples:
+- Explain this error.
+- Summarize this PDF.
+- Explain this diagram.
+- Analyze this webpage.
+- Help me understand this application screen.
+
+Screen capture must be permission-based.
+
+Do not continuously monitor the screen secretly.
+
+---
+
+# 11. BROWSER INTELLIGENCE
+
+Allow ONYX to work with authorized browser content.
+
+Capabilities:
+- Read a shared or authorized webpage.
+- Summarize pages.
+- Explain technical terms.
+- Answer questions about the page.
+- Extract relevant information.
+- Compare authorized pages.
+- Perform approved research.
+
+Example:
+
+"ONYX, analyze this Wikipedia page and explain it simply."
+
+ONYX should access the authorized page content, analyze it and respond.
+
+Do not claim access to browser tabs that have not been authorized or made available.
+
+---
+
+# 12. ONYX CREATOR STUDIO
+
+Create a creative workspace that can help users produce:
+
+- Websites.
+- Web applications.
+- Mobile applications.
+- Desktop applications.
+- Games.
+- Documents.
+- Presentations.
+- Images and designs.
+- Code projects.
+
+Include:
+- Project creation.
+- File management.
+- Live preview.
+- Code editing.
+- Build tools.
+- Testing.
+- Debugging.
+- Export.
+- ZIP packaging.
+- Downloadable outputs.
+
+### Live Coding Workspace
+
+Include:
+- Code editor.
+- File explorer.
+- Terminal integration with permissions.
+- Live preview.
+- Error detection.
+- Debugging.
+- Build status.
+
+### Website Deployment Assistant
+
+Allow ONYX to guide or perform approved deployments using connected hosting providers.
+
+### App Packaging Assistant
+
+Support packaging for:
+- Windows `.exe` / installer.
+- macOS `.dmg`.
+- Linux packages.
+- Android `.apk`.
+
+Do not pretend an installer has been successfully created until the build actually succeeds.
+
+Android should use a suitable Android-native or cross-platform architecture rather than attempting to package Electron directly as an APK.
+
+---
+
+# 13. MULTIPLE AI AGENTS
+
+Create specialized agents:
+
+- Research Agent.
+- Coding Agent.
+- Design Agent.
+- Testing Agent.
+- File Management Agent.
+- Planning Agent.
+
+ONYX acts as the central orchestrator.
+
+It should:
+1. Understand the task.
+2. Select suitable agents.
+3. Assign subtasks.
+4. Monitor progress.
+5. Combine results.
+6. Verify the final output.
+
+Provide a dashboard showing active agents and their tasks.
+
+Agents must follow the same permission and safety rules as ONYX.
+
+---
+
+# 14. ADVANCED PERSONALIZATION
+
+Include:
+
+**Multiple personalities**
+- Professional.
+- Friendly.
+- Creative.
+- Technical.
+- Minimal.
+- Humorous.
+
+**Custom assistant identity**
+- Custom assistant name.
+- Custom wake word where technically supported.
+- Custom voice.
+- Custom digital face.
+
+**Multiple user profiles**
+- Separate settings.
+- Separate conversations.
+- Separate preferences.
+- Separate local workspaces.
+
+**Long-term memory**
+- User-approved preferences.
+- Relevant project context.
+- Conversation context.
+- Memory controls.
+- Ability to review and correct stored information.
+
+Users must control what ONYX remembers.
+
+---
+
+# 15. ONYX CONTROL CENTRE
+
+Create a central settings and system management area.
+
+Sections:
+- AI Providers.
+- Model Manager.
+- Voice.
+- Digital Face.
+- Appearance.
+- Memory.
+- Privacy.
+- Permissions.
+- Computer Control.
+- Integrations.
+- Plugins.
+- Accounts.
+- Backups.
+- Updates.
+- System Monitor.
+- Developer Settings.
+
+Include a Quick Actions menu and keyboard shortcuts.
+
+---
+
+# 16. ONYX EVERYWHERE
+
+Create a floating assistant interface accessible across Windows applications.
+
+Features:
+- Global shortcut.
+- Floating digital face.
+- Quick voice command.
+- Quick text command.
+- Hide/show.
+- Move around the screen.
+- Compact mode.
+- Ambient mode.
+
+Respect user-selected application and microphone permissions.
+
+---
+
+# 17. SYSTEM MONITOR
+
+Create a system monitoring panel.
+
+Display where available:
+- CPU usage.
+- RAM usage.
+- Storage.
+- Network state.
+- Active applications.
+- Current AI provider.
+- Current AI model.
+- Microphone state.
+- Current task.
+- Desktop application version.
+
+Use actual system information rather than invented sample values.
+
+---
+
+# 18. SCHEDULER AND REMINDERS
+
+Support:
+- Scheduled tasks.
+- Reminders.
+- Recurring tasks.
+- Task history.
+- Notifications.
+- User-controlled background execution.
+
+Display scheduled tasks clearly.
+
+Allow users to pause, edit or cancel them.
+
+---
+
+# 19. PLUGIN MARKETPLACE
+
+Create an extensible plugin architecture.
+
+Include:
+- Plugin catalogue.
+- Search.
+- Categories.
+- Installation.
+- Enable/disable.
+- Removal.
+- Permissions.
+- Developer information.
+- Version information.
+
+Support integrations with applications such as:
+- VS Code.
+- Chrome.
+- Firefox.
+- Notepad.
+- File Explorer.
+- Spotify.
+
+Use secure permission boundaries.
+
+Treat third-party plugins as untrusted until reviewed and explicitly authorized.
+
+Never allow a plugin to access everything by default.
+
+---
+
+# 20. ACCOUNTS, LOGIN AND CLOUD SYNC
+
+The official website should include:
+
+- Login.
+- Sign up.
+- Google authentication.
+- Email authentication.
+- Password recovery.
+- Profile management.
+- Sign out.
+
+Create an optional ONYX account system.
+
+Account features:
+- Cloud backup.
+- Conversation synchronization.
+- Project synchronization.
+- Settings synchronization.
+- Cross-device recovery.
+- Device management.
+- Saved preferences.
+- Backup history.
+- Storage usage.
+- Recently deleted items.
+
+Important:
+
+Users must be able to use ONYX locally without creating an account.
+
+Cloud synchronization must be optional.
+
+Local data must remain available to users who do not want cloud services.
+
+Do not claim that login automatically backs up local files. Implement actual backup, versioning and recovery functionality.
+
+Use secure authentication and access controls.
+
+---
+
+# 21. KNOWLEDGE LIBRARY AND RECOVERY CENTRE
+
+Create a personal knowledge library.
+
+Support:
+- Saved documents.
+- Saved notes.
+- Important conversations.
+- Project references.
+- User-approved memory.
+- Search.
+
+Create a Recovery Centre with:
+- Previous backups.
+- Recoverable conversations.
+- Recoverable projects.
+- Recently deleted items.
+- Version history.
+
+Allow recovery where a valid backup exists.
+
+---
+
+# 22. OFFICIAL ONYX WEBSITE
+
+Build a separate premium website.
+
+Pages:
+
+1. Home.
+2. Features.
+3. Live Preview.
+4. Download.
+5. Documentation.
+6. About Creator.
+7. Changelog.
+8. Support.
+9. Login.
+10. Sign Up.
+
+Website design:
+- Premium dark theme.
+- Silver and cyan accents.
+- Cinematic hero section.
+- Smooth animations.
+- Interactive product demonstrations.
+- Responsive design.
+- Fast performance.
+
+### Download page
+
+Initially support Windows.
+
+Display:
+- Current version.
+- Release date.
+- System requirements.
+- Changelog.
+- Download installer.
+- Installation instructions.
+- Update information.
+
+Prepare the architecture for macOS and Linux releases.
+
+### About Creator
+
+Include:
+
+Created by Aditya Singh.
+
+Use this biography:
+
+"Aditya Singh is an aspiring technology creator with a passion for artificial intelligence, software development and innovative digital experiences. He enjoys turning ambitious ideas into reality through technology, creativity and experimentation. ONYX is one of his visions: an intelligent personal assistant designed to bring the future of human-computer interaction closer."
+
+Use a placeholder for the creator's future personal website.
+
+Do not invent personal contact details.
+
+---
+
+# 23. IMPORTANT: CENTRAL DEVELOPMENT AND PUBLISHING SYSTEM
+
+This is one of the most important parts of the entire project.
+
+ONYX must be designed around a single central source code repository on GitHub.
+
+Google AI Studio is the development environment.
+
+GitHub is the source of truth.
+
+GitHub Actions is the automated build and deployment system.
+
+The website and desktop application must use a shared, version-controlled project architecture where appropriate.
+
+### Desired development workflow
+
+The creator edits ONYX in Google AI Studio.
+
+The creator synchronizes the approved changes to GitHub.
+
+GitHub Actions automatically:
+1. Detects the changes.
+2. Installs dependencies.
+3. Runs code-quality checks.
+4. Runs tests.
+5. Builds the website.
+6. Deploys the website if all required checks pass.
+7. Builds the desktop application when appropriate.
+8. Publishes desktop releases through the approved release workflow.
+
+The system must distinguish between ordinary code synchronization and public release approval.
+
+Do not publish an unfinished desktop installer simply because code was saved.
+
+### Website automatic deployment
+
+When approved changes reach the main branch:
+- Automatically build the website.
+- Run tests.
+- Deploy the new version.
+- Report deployment success or failure.
+- Keep the previous deployment available for recovery.
+
+### Desktop automatic releases
+
+When an approved release is created:
+- Build the Windows application.
+- Run packaging checks.
+- Generate update metadata.
+- Publish release artifacts.
+- Publish release notes.
+- Make the release available to the ONYX updater.
+
+Use Electron and a suitable update framework such as electron-builder with electron-updater.
+
+Configure GitHub Actions for automated releases.
+
+### One-Click Publish
+
+Create a private developer dashboard with:
+
+- Publish Update.
+- Build Website.
+- Build Desktop App.
+- Run Tests.
+- View Build Logs.
+- Website Version.
+- Desktop Version.
+- Cloud Configuration Version.
+- Release Notes.
+- Beta Channel.
+- Stable Channel.
+- Rollback.
+- Previous Releases.
+
+The dashboard must display real pipeline status, not simulated buttons.
+
+### Beta Testing
+
+Support:
+- Development builds.
+- Beta releases.
+- Stable releases.
+
+Allow the creator to test a release before distributing it publicly.
+
+### Emergency Rollback
+
+If a release has a serious problem:
+- Stop further rollout.
+- Keep the previous stable version available.
+- Allow publication of a corrected, higher-version release.
+- Preserve user data.
+
+### Independent version tracking
+
+Track:
+- Website version.
+- Desktop version.
+- Cloud configuration version.
+- Backend version.
+
+Do not force a desktop reinstall when only website content or supported remote configuration changes.
+
+### Remote configuration
+
+Support centrally managed:
+- Announcements.
+- Feature flags.
+- Help content.
+- Supported settings.
+- Maintenance notices.
+
+Remote configuration must never be used to silently download and execute arbitrary code.
+
+---
+
+# 24. AUTOMATIC DESKTOP UPDATES
+
+Build a real automatic update system.
+
+The Windows desktop app must periodically check for approved updates.
+
+When an update is available, display:
+
+"An ONYX update is available!"
+
+Show:
+- Current version.
+- New version.
+- What's new.
+- Download progress.
+- Update status.
+
+Buttons:
+- Update Now.
+- Remind Me Later.
+- View Release Notes.
+
+Support:
+- Automatic update checks.
+- Manual update checks.
+- Secure downloads.
+- Integrity verification.
+- Update error handling.
+- User-controlled installation.
+- Restart to update.
+- Beta/stable channels.
+- Staged rollouts.
+- Update history.
+
+Preserve:
+- API keys.
+- User settings.
+- Conversations.
+- Projects.
+- Local memory.
+- User profiles.
+
+Never overwrite user data during an update.
+
+The updater must verify update metadata and downloaded artifacts.
+
+Never execute unverified update files.
+
+Do not silently downgrade a user's application.
+
+Provide a clear recovery path if an update fails.
+
+---
+
+# 25. SECURITY AND PRIVACY
+
+Security is a fundamental requirement.
+
+Implement:
+- Electron context isolation.
+- Sandboxed renderer.
+- Secure IPC.
+- Input validation.
+- Secure API communication.
+- Permission-based automation.
+- Secure authentication.
+- Safe local storage.
+- Audit logs.
+- Error handling.
+- Dependency checks.
+
+API keys must never appear in:
+- Frontend source code.
+- Public GitHub repositories.
+- Logs.
+- Screenshots.
+- Website bundles.
+
+Use appropriate OS-backed credential storage for desktop API keys.
+
+Use GitHub Actions secrets for publishing credentials.
+
+Never put signing certificates or release tokens into the repository.
+
+Provide:
+- Privacy controls.
+- Microphone controls.
+- Screen capture permissions.
+- File access permissions.
+- Clipboard permissions.
+- Background task controls.
+
+---
+
+# 26. DEVELOPER EXPERIENCE
+
+Create a clean project structure.
+
+Include:
+- README.
+- Installation instructions.
+- Environment variable example file without secrets.
+- Architecture documentation.
+- Development instructions.
+- Build instructions.
+- Deployment instructions.
+- Release instructions.
+- Troubleshooting guide.
+- GitHub Actions workflows.
+
+Use environment variables for configuration.
+
+Provide meaningful error messages.
+
+Avoid unnecessary dependencies.
+
+Keep the application modular and maintainable.
+
+---
+
+# 27. DEVELOPMENT PHASES
+
+Do not attempt to generate the entire ecosystem in one unverified operation.
+
+Develop in phases.
+
+### Phase 1 — Foundation
+- Project architecture.
+- Shared design system.
+- Official website.
+- Electron desktop shell.
+- Main interface.
+- Navigation.
+- Settings structure.
+- GitHub-ready repository.
+
+### Phase 2 — Intelligence
+- Gemini integration.
+- OpenRouter integration.
+- Custom providers.
+- Model manager.
+- Offline model adapters.
+- Streaming responses.
+- Conversation storage.
+
+### Phase 3 — Human Interaction
+- 3D face.
+- Voice recognition.
+- Text-to-speech.
+- Live transcription.
+- Voice settings.
+- Conversation interruption.
+
+### Phase 4 — Desktop Intelligence
+- Computer control.
+- Screen intelligence.
+- File search.
+- Browser integration.
+- Mission Control.
+- Task queue.
+- Emergency Stop.
+
+### Phase 5 — Creator Studio
+- Coding workspace.
+- Website builder.
+- App builder.
+- Game creation support.
+- Testing.
+- Packaging.
+- Export.
+
+### Phase 6 — Ecosystem
+- Accounts.
+- Cloud backup.
+- Cloud sync.
+- Plugin marketplace.
+- Multiple profiles.
+- Knowledge library.
+- Recovery Centre.
+
+### Phase 7 — Publishing Infrastructure
+- GitHub synchronization.
+- CI/CD.
+- Website deployment.
+- Electron packaging.
+- Release automation.
+- Automatic updates.
+- Beta channels.
+- Rollback.
+- Developer Control Centre.
+
+### Phase 8 — Testing and Release
+- Functional tests.
+- Security checks.
+- Performance checks.
+- Desktop testing.
+- Website testing.
+- Update testing.
+- Windows installer.
+- Documentation.
+
+---
+
+# 28. STRICT BUILDING RULES
+
+These instructions are mandatory.
+
+1. Build actual functionality, not just visual demonstrations.
+2. Do not create fake buttons.
+3. Do not simulate successful API connections.
+4. Do not invent computer system information.
+5. Do not claim an update was installed unless it was.
+6. Do not claim a build succeeded unless it was tested.
+7. Do not silently use paid APIs.
+8. Do not expose API keys.
+9. Do not ignore failed tests.
+10. Do not remove existing working features when adding new ones.
+11. Maintain consistent branding across the website and desktop app.
+12. Keep the application usable on ordinary Windows computers without requiring a dedicated GPU.
+13. Optimize animations and 3D rendering for performance.
+14. Provide graceful fallbacks if hardware acceleration is unavailable.
+15. Use modular architecture and separate services.
+16. Keep offline functionality separate from cloud-dependent functionality.
+17. Require explicit permission for sensitive computer operations.
+18. Preserve user data during upgrades.
+19. Never publish a failing stable release.
+20. Document incomplete functionality honestly.
+
+When a feature cannot be implemented in the current phase, create the correct architectural interface and clearly mark it as pending. Never present an unfinished feature as operational.
+
+---
+
+# 29. FIRST TASK — BEGIN BUILDING
+
+Start with Phase 1.
+
+Before coding:
+1. Explain the proposed architecture.
+2. Show the project folder structure.
+3. Identify the website and desktop application entry points.
+4. Explain how shared components will work.
+5. Explain how Google AI Studio will synchronize with GitHub.
+6. Explain how future Electron packaging and CI/CD will fit into the architecture.
+
+Then begin implementing Phase 1.
+
+Create the actual files.
+
+Build the website and desktop application foundation.
+
+Make sure the desktop application is genuinely Electron-based and not merely a browser preview pretending to be a desktop application.
+
+Create a working, premium ONYX interface with navigation, settings, conversation area, digital-face foundation and responsive website.
+
+Create initial testing and build scripts.
+
+Run available tests and fix errors before declaring Phase 1 complete.
+
+At the end, report:
+- Files created.
+- Features actually working.
+- Features still pending.
+- Tests performed.
+- Errors remaining.
+- Exact next development phase.
+
+**FINAL PRINCIPLE: ONYX must become a real, extensible personal AI desktop assistant ecosystem. Prioritize working software, security, reliability and a premium user experience over impressive-looking but nonfunctional demonstrations.**

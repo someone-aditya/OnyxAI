@@ -1,0 +1,24 @@
+{
+  "name": "onyx-desktop-windows",
+  "productName": "ONYX",
+  "version": "1.0.0-alpha.1",
+  "description": "ONYX Personal AI Desktop Assistant for Windows — Created by Aditya Singh",
+  "author": "Aditya Singh",
+  "main": "dist-electron/main.js",
+  "type": "module",
+  "scripts": {
+    "compile:electron": "tsc -p tsconfig.electron.json",
+    "dev:electron": "npm run compile:electron && electron .",
+    "pack:win": "npm run compile:electron && electron-builder --win --config electron-builder.yml",
+    "publish:win": "npm run compile:electron && electron-builder --win --publish always --config electron-builder.yml"
+  },
+  "dependencies": {
+    "electron-updater": "^6.3.9"
+  },
+  "devDependencies": {
+    "electron": "^35.1.2",
+    "electron-builder": "^26.0.12",
+    "typescript": "^5.8.2",
+    "@types/node": "^22.14.0"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "ONYX — Personal AI Desktop Assistant & Intelligence Ecosystem",
+  "description": "Beyond Commands. Beyond Ordinary. Official website and modular desktop assistant foundation for ONYX, created by Aditya Singh.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

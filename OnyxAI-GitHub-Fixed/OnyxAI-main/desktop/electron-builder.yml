@@ -1,0 +1,46 @@
+appId: com.adityasingh.onyx.desktop
+productName: ONYX
+copyright: Copyright © 2026 Aditya Singh
+asar: true
+
+directories:
+  output: release
+  buildResources: resources
+
+files:
+  - dist-electron/**/*
+  - ../dist/**/*
+  - package.json
+
+publish:
+  provider: github
+  owner: adityasingh
+  repo: onyx
+  releaseType: release
+
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  artifactName: "ONYX-Setup-${version}-win-${arch}.${ext}"
+  verifyUpdateCodeSignature: true
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  deleteAppDataOnUninstall: false
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: ONYX
+
+mac:
+  category: public.app-category.productivity
+  target:
+    - dmg
+
+linux:
+  category: Utility
+  target:
+    - AppImage
